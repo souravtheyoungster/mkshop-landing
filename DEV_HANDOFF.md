@@ -6,8 +6,8 @@ builder (`/dashboard/landing-page`), so the team can pick a template and only
 swap product content — instead of building every page from blank blocks.
 
 Three template designs are proposed. A fully working, coded example of
-Template 1 is included (`nova-hair-dryer.html`) and is live at:
-**https://mkshopbd.com/lp/nova-hair-dryer.html**
+Template 1 is included in this repo (`nova-hair-dryer.html`) — open it in a
+browser to see the target look and behaviour.
 
 An interactive demo of all three designs (what they should look like):
 see `index.html` in this repo (open in a browser).
@@ -60,5 +60,5 @@ Example uses Dhaka ৳60 / outside ৳120 as placeholders — use the real value
 the existing shipping settings.
 
 ## Files in this repo
-- `nova-hair-dryer.html` — coded Template 1 example (live).
+- `nova-hair-dryer.html` — coded Template 1 example.
 - `index.html` — interactive demo showing all three template designs.
